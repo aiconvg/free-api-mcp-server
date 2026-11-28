@@ -95,7 +95,7 @@ FREE_API_TOKEN=<你的令牌> FREE_API_BASE_URL=https://www.open-api.aiconvg.xin
 ## Example Calls
 
 - `list_voices { "lang": "zh" }`
-- `text_to_speech { "text": "你好，欢迎使用", "voice": "zh_CN-huayan-medium", "speed": 1.0 }` → returns `audioUrl`
+- `text_to_speech { "text": "你好，欢迎使用", "voice": "zh_CN-xiao_ya-medium", "speed": 1.0 }` → returns `audioUrl`
 - `speech_to_text { "audioUrl": "https://example.com/a.mp3" }`
 - `ocr_image { "imageUrl": "https://example.com/a.png", "mode": "full" }`
 - `dubbing_submit { "segments": [{ "voice": "...", "text": "第一句" }, { "voice": "...", "text": "第二句" }] }`
@@ -246,7 +246,7 @@ FREE_API_TOKEN=<你的令牌> FREE_API_BASE_URL=https://www.open-api.aiconvg.xin
 ## 调用示例
 
 - `list_voices { "lang": "zh" }`
-- `text_to_speech { "text": "你好，欢迎使用", "voice": "zh_CN-huayan-medium", "speed": 1.0 }` → 返回 `audioUrl`
+- `text_to_speech { "text": "你好，欢迎使用", "voice": "zh_CN-xiao_ya-medium", "speed": 1.0 }` → 返回 `audioUrl`
 - `speech_to_text { "audioUrl": "https://example.com/a.mp3" }`
 - `ocr_image { "imageUrl": "https://example.com/a.png", "mode": "full" }`
 - `dubbing_submit { "segments": [{ "voice": "...", "text": "第一句" }, { "voice": "...", "text": "第二句" }] }`
